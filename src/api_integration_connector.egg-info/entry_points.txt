@@ -1,2 +1,0 @@
-[console_scripts]
-integration-connector = integration_connector.cli:main
